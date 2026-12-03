@@ -170,7 +170,9 @@ fn disks() -> Vec<DiskUsage> {
     let mut seen = std::collections::HashSet::new();
     for line in mounts.lines() {
         let f: Vec<&str> = line.split_whitespace().collect();
-        if f.len() < 3 || !REAL_FS.contains(&f[2]) || !seen.insert(f[0].to_string()) {
+        // Skip read-only mounts (squashfs images, ro bind mounts): they always look 100 % full.
+        let read_only = f.get(3).is_some_and(|o| o.split(',').any(|x| x == "ro"));
+        if f.len() < 3 || read_only || !REAL_FS.contains(&f[2]) || !seen.insert(f[0].to_string()) {
             continue;
         }
         let mount = f[1].replace("\\040", " ");

@@ -68,6 +68,9 @@ See [docs/architecture.md](docs/architecture.md) for the full design and
   verify against the PICMG COM-HPC spec and each datasheet, and review before fabrication.
 * The firmware targets Zephyr v3.7 LTS and a NUCLEO-G474RE for bring-up; the carrier
   board uses the same pin map (`firmware/supervisor/boards/nucleo_g474re.overlay`).
-* Rust code targets stable Rust ≥ 1.78; Linux daemons are Linux-only.
+* Rust: the Linux workspace builds, passes `cargo test` and `cargo clippy` (no warnings) and was
+  smoke-tested end-to-end (sysmond + iod + agentd, plain-HTTP mode) on Ubuntu 26.04; the Tauri
+  backend builds and is clippy-clean on Windows (MSVC). Linux daemons are Linux-only.
+* Not yet verified on hardware: MCU link, DFU, TLS mode, LLM proxy against a running model.
 
 Licensed under Apache-2.0 (see [LICENSE](LICENSE)).

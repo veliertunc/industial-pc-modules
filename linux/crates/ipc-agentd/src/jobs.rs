@@ -18,7 +18,7 @@ pub struct Jobs(Arc<Mutex<HashMap<String, Job>>>);
 impl Jobs {
     pub fn list(&self) -> Vec<Job> {
         let mut v: Vec<Job> = self.0.lock().unwrap().values().cloned().collect();
-        v.sort_by(|a, b| b.started_ms.cmp(&a.started_ms));
+        v.sort_by_key(|j| std::cmp::Reverse(j.started_ms));
         v
     }
 
@@ -158,19 +158,5 @@ impl JobHandle {
             bail!("{prog} failed ({st})");
         }
         Ok(())
-    }
-
-    /// Run a command and capture stdout (also logged).
-    pub async fn output(&self, prog: &str, args: &[String]) -> Result<String> {
-        self.log(format!("$ {prog} {}", args.join(" ")));
-        let o = tokio::process::Command::new(prog).args(args).stdin(Stdio::null()).output().await?;
-        let s = String::from_utf8_lossy(&o.stdout).to_string();
-        for l in s.lines().chain(String::from_utf8_lossy(&o.stderr).lines()) {
-            self.log(l.to_string());
-        }
-        if !o.status.success() {
-            bail!("{prog} failed ({})", o.status);
-        }
-        Ok(s)
     }
 }

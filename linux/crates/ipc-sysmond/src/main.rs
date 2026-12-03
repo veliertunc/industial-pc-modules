@@ -110,7 +110,7 @@ fn main() -> Result<()> {
 
     for sig in [libc::SIGTERM, libc::SIGINT] {
         // SAFETY: the handler only stores to an atomic, which is async-signal-safe.
-        unsafe { libc::signal(sig, on_signal as libc::sighandler_t) };
+        unsafe { libc::signal(sig, on_signal as *const () as libc::sighandler_t) };
     }
 
     col.sample(); // prime CPU/net deltas
@@ -136,7 +136,7 @@ fn main() -> Result<()> {
         }
         evaluate(&cfg, &mut alerts, &conn, &m);
 
-        if last_prune.map_or(true, |t| t.elapsed() > Duration::from_secs(3600)) {
+        if last_prune.is_none_or(|t| t.elapsed() > Duration::from_secs(3600)) {
             last_prune = Some(Instant::now());
             let now = now_ms();
             if let Err(e) = db::prune(&conn, now - cfg.metrics_retention_h * 3_600_000, now - cfg.events_retention_d * 86_400_000) {
