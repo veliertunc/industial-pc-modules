@@ -37,6 +37,20 @@ systemd-networkd config (`mgmt0` static, `plant0` DHCP, names pinned by PCI path
 persistent journald, the module hardware watchdog, kernel parameters for the variant, and the
 optional touch-panel kiosk.
 
+Variant MCU settings (`fan_present`, `vin_low_mv`) are written to the `[mcu_settings]` table of
+`/etc/ipc/iod.toml`, and ipc-iod pushes them to the supervisor after every connect.
+
+## Kernel
+
+`kernel/ipc.config` is a config fragment with everything the carrier needs (NVMe, igc,
+CDC-ACM, amdgpu/i915/xe, hwmon, watchdogs, nftables, hardening). `kernel/ipc-rt.config` adds
+PREEMPT_RT. `kernel/build-kernel.sh <version> [--rt]` builds Debian kernel packages from
+kernel.org stable and reports any fragment line Kconfig dropped. Both fragments were checked
+against v6.12.120. See [docs/guides/04-embedded-kernel.md](../docs/guides/04-embedded-kernel.md).
+
+Step-by-step guides for provisioning, configuration, LLM setup and updates are in
+[docs/guides/](../docs/guides/README.md).
+
 ## Useful commands on the device
 
 ```bash

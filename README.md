@@ -19,11 +19,14 @@ a host watchdog, fan/backlight control, USB port power, and the industrial I/O.
 
 ```
 docs/                     Architecture, protocols (MCU link, daemon IPC, REST API), security
-hardware/                 Block diagrams, power budget, BOM, SKiDL schematic sources (netlist generator)
+docs/guides/              Step-by-step guides: KiCad capture, bring-up, firmware, kernel, provisioning, config, LLM, updates
+hardware/                 Block diagrams, power budget, SKiDL schematic sources (netlist/BOM generator)
+hardware/kicad/           Generated KiCad 9/10 hierarchical schematic projects, one per variant
 firmware/supervisor/      Zephyr RTOS firmware for the STM32G474 supervisor (MCUboot + mcumgr DFU)
 linux/
   crates/                 Rust workspace: ipc-proto, ipc-common, ipc-sysmond, ipc-iod, ipc-agentd
   systemd/ udev/ config/  Units, udev rules, tmpfiles, polkit, avahi, default configs
+  kernel/                 Kernel config fragments (+ PREEMPT_RT) and .deb build script
   setup/                  Provisioning (provision.sh + per-variant env), networkd, nftables, kiosk
   llm/                    Ollama + llama.cpp installers, systemd units, Modelfile, model matrix
   packaging/              Build, .deb packaging, signed update bundles, key generation
@@ -51,8 +54,9 @@ See [docs/architecture.md](docs/architecture.md) for the full design and
 
 ## Quick start
 
-1. **Hardware** — read [hardware/README.md](hardware/README.md); generate the netlist/BOM:
-   `pip install skidl && python hardware/schematics/ipc_carrier.py --variant ipc-13`
+1. **Hardware**: read [hardware/README.md](hardware/README.md). Open
+   `hardware/kicad/ipc-13/ipc-13.kicad_pro` in KiCad, or regenerate the projects with
+   `python hardware/schematics/kicad_export.py` (netlist/BOM: `ipc_carrier.py --variant ipc-13`).
 2. **Firmware** — `west build -b nucleo_g474re --sysbuild firmware/supervisor` (Zephyr v3.7 LTS),
    see [firmware/supervisor/README.md](firmware/supervisor/README.md).
 3. **Linux daemons** — `cd linux && cargo build --release` (on Linux / cross to x86_64-unknown-linux-gnu),
@@ -60,9 +64,23 @@ See [docs/architecture.md](docs/architecture.md) for the full design and
 4. **LLM** — `sudo linux/llm/install-ollama.sh ipc-13` (optionally `install-llamacpp.sh`).
 5. **Host app** — `cd host-app && npm install && npm run tauri dev`.
 
+The full procedures, in order, are in **[docs/guides/](docs/guides/README.md)**:
+
+1. KiCad capture
+2. board bring-up
+3. supervisor firmware
+4. embedded kernel
+5. OS provisioning
+6. device configuration
+7. local LLM
+8. fleet and updates
+9. troubleshooting
+
 ## Status / honesty notes
 
-* The schematics are a **reference design expressed as SKiDL code** (logical netlist + BOM).
+* The schematics are a **reference design expressed as SKiDL code** (logical netlist + BOM), exported
+  to KiCad projects that were checked with KiCad 10.0.6 `kicad-cli`: the netlist is identical to
+  SKiDL and ERC reports 0 errors. Symbols are generated boxes with logical pin numbers.
   IC pin *numbers* in the generated netlist are logical placeholders; pin *names* and
   connectivity are the design intent. An EE must capture into KiCad with vendor symbols,
   verify against the PICMG COM-HPC spec and each datasheet, and review before fabrication.
@@ -71,6 +89,9 @@ See [docs/architecture.md](docs/architecture.md) for the full design and
 * Rust: the Linux workspace builds, passes `cargo test` and `cargo clippy` (no warnings) and was
   smoke-tested end-to-end (sysmond + iod + agentd, plain-HTTP mode) on Ubuntu 26.04; the Tauri
   backend builds and is clippy-clean on Windows (MSVC). Linux daemons are Linux-only.
-* Not yet verified on hardware: MCU link, DFU, TLS mode, LLM proxy against a running model.
+* The kernel config fragments were checked against v6.12.120 Kconfig (every line applies; with
+  PREEMPT_RT, i915 drops out by design). A full kernel compile and boot was not run here.
+* Not yet verified on hardware: MCU link, DFU, the LLM proxy against a running model, the
+  kernel on a real module.
 
 Licensed under Apache-2.0 (see [LICENSE](LICENSE)).

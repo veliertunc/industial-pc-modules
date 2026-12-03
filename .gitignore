@@ -7,3 +7,5 @@ __pycache__/
 keys/
 fleet-ca/
 *.key
+linux/kernel/work/
+linux/kernel/out/

@@ -1,1 +1,2 @@
 skidl>=1.2
+# kicad_verify.py additionally needs kicad-cli (KiCad 9 or 10) on PATH or in KICAD_CLI

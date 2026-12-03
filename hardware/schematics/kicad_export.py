@@ -11,7 +11,7 @@ Writes <out>/<variant>/:
     sym-lib-table               project library table pointing at it
 
 Connectivity is expressed with global labels on every pin (no drawn wires), so the
-KiCad netlist is identical to the SKiDL netlist; `verify` in this file checks that with
+KiCad netlist is identical to the SKiDL netlist; kicad_verify.py checks that with
 kicad-cli. Symbols are generated boxes with the same logical pin numbers as the SKiDL
 netlist -- swap them for vendor symbols during capture (see hardware/README.md).
 

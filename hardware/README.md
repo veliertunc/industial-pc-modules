@@ -3,14 +3,36 @@
 One **8-layer** carrier PCB (PCIe Gen4 / USB3 / eDP routing, 85 Ω/90 Ω/100 Ω
 impedance control) with a variant-specific BOM and enclosure. The schematic is maintained as
 code in [`schematics/`](schematics) using [SKiDL](https://github.com/devbisme/skidl), which
-generates a KiCad netlist and a BOM per variant.
+generates a KiCad netlist and a BOM per variant **and native KiCad 9/10 schematic projects**
+in [`kicad/`](kicad).
 
 ```
-pip install skidl
+pip install -r hardware/schematics/requirements.txt
 python hardware/schematics/ipc_carrier.py --variant ipc-7   # → build/ipc-7.net, build/ipc-7-bom.csv
-python hardware/schematics/ipc_carrier.py --variant ipc-11
-python hardware/schematics/ipc_carrier.py --variant ipc-13
+python hardware/schematics/kicad_export.py                   # → kicad/<variant>/<variant>.kicad_pro (all variants)
+python hardware/schematics/kicad_verify.py --variant ipc-7   # KiCad netlist == SKiDL netlist, ERC errors = 0
 ```
+
+## KiCad schematics
+
+| Project | Sheets | Parts |
+|---|---|---|
+| [`kicad/ipc-7/ipc-7.kicad_pro`](kicad/ipc-7) | overview + power, module, supervisor, usb, ethernet, display, industrial_io, storage | 337 |
+| [`kicad/ipc-11/ipc-11.kicad_pro`](kicad/ipc-11) | same | 332 |
+| [`kicad/ipc-13/ipc-13.kicad_pro`](kicad/ipc-13) | same | 333 |
+
+The projects are hierarchical (one sheet per functional block) and use global labels on
+every pin for connectivity, with generated symbols (library nickname `ipc`, embedded in each
+project). Verified with KiCad 10.0.6 `kicad-cli`:
+
+* the exported netlist matches the SKiDL netlist net-for-net (0 mismatches);
+* ERC reports 0 errors;
+* the warnings are only intentionally unused signals and footprints that are not in the
+  stock libraries.
+
+They are **generated**: change the SKiDL blocks and re-run `kicad_export.py`. For the
+capture flow (vendor symbols, footprints, freezing a revision for layout), see
+[docs/guides/01-kicad-schematics.md](../docs/guides/01-kicad-schematics.md).
 
 > **Review required.** IC pin numbers in the generated netlist are logical placeholders; pin
 > names/connectivity are the design intent. Capture with vendor KiCad symbols, check every
