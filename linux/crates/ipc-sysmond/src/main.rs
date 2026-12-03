@@ -122,7 +122,7 @@ fn main() -> Result<()> {
         severity: Severity::Info, detail: serde_json::json!({ "version": env!("CARGO_PKG_VERSION") }),
     })?;
 
-    let mut last_prune = Instant::now() - Duration::from_secs(3600);
+    let mut last_prune: Option<Instant> = None; // Instant - 1h would panic shortly after boot
     while !STOP.load(Ordering::Relaxed) {
         let t0 = Instant::now();
         let m = col.sample();
@@ -136,8 +136,8 @@ fn main() -> Result<()> {
         }
         evaluate(&cfg, &mut alerts, &conn, &m);
 
-        if last_prune.elapsed() > Duration::from_secs(3600) {
-            last_prune = Instant::now();
+        if last_prune.map_or(true, |t| t.elapsed() > Duration::from_secs(3600)) {
+            last_prune = Some(Instant::now());
             let now = now_ms();
             if let Err(e) = db::prune(&conn, now - cfg.metrics_retention_h * 3_600_000, now - cfg.events_retention_d * 86_400_000) {
                 error!("prune: {e:#}");

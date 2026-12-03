@@ -1,0 +1,9 @@
+target/
+node_modules/
+dist/
+hardware/schematics/build/
+__pycache__/
+*.pyc
+keys/
+fleet-ca/
+*.key
