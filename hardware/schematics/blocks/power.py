@@ -33,7 +33,7 @@ def power_block(v):
     # Current/voltage monitor (85 V, I2C)
     R("5m 1% 2512", "VIN_EF", "VIN_PROT", fp="Resistor_SMD:R_2512_6332Metric")
     ina = ic("INA238", ["INP", "INN", "VBUS", "VS", "GND", "SCL", "SDA", "ALERT", "A0", "A1"],
-             "Package_SO:VSSOP-10_3x3mm_P0.5mm", mpn="INA238AIDGSR")
+             "Package_SO:MSOP-10_3x3mm_P0.5mm", mpn="INA238AIDGSR")
     connect(ina, {"INP": "VIN_EF", "INN": "VIN_PROT", "VBUS": "VIN_PROT", "VS": "3V3_SBY", "GND": "GND",
                   "SCL": "I2C1_SCL", "SDA": "I2C1_SDA", "ALERT": "VIN_ALERT#", "A0": "GND", "A1": "GND"})
     decouple("3V3_SBY", "100n")
@@ -65,7 +65,7 @@ def power_block(v):
     for i, (g, s, d) in enumerate((("BB_HO1", "BB_SW1", "VIN_PROT"), ("BB_LO1", "GND", "BB_SW1"),
                                    ("BB_HO2", "BB_SW2", "BB_CSA"), ("BB_LO2", "GND", "BB_SW2"))):
         nmos(f"Q_BB{i+1}", g, d, s, mpn="BSC037N08NS5", fp="Package_TO_SOT_SMD:TDSON-8-1")
-    L(v["buckboost_inductor"], "BB_SW1", "BB_SW2", fp="Inductor_SMD:L_Bourns_SRP1770TA", mpn="per variant")
+    L(v["buckboost_inductor"], "BB_SW1", "BB_SW2", fp="Inductor_SMD:L_Bourns_SRP1770TA_16.9x16.9mm", mpn="per variant")
     R("2m 2512", "BB_CSA", "12V_MAIN", fp="Resistor_SMD:R_2512_6332Metric")
     C("100nF", "BB_BOOT1", "BB_SW1"); C("100nF", "BB_BOOT2", "BB_SW2"); C("2.2uF", "BB_VCC")
     R("110k", "12V_MAIN", "BB_FB"); R("10k", "BB_FB", "GND")
@@ -81,7 +81,7 @@ def power_block(v):
         connect(b, {"VIN": "12V_MAIN", "EN": "PG_12V", "SW": f"{out}_SW", "BOOT": f"{out}_BOOT",
                     "FB": f"{out}_FB", "SS": f"{out}_SS", "PG": f"PG_{out}", "MODE": "GND", "GND": "GND"})
         C("100nF", f"{out}_BOOT", f"{out}_SW"); C("22nF", f"{out}_SS")
-        L("1.5uH", f"{out}_SW", out, fp="Inductor_SMD:L_Bourns_SRP7028A")
+        L("1.5uH", f"{out}_SW", out, fp="Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
         R(fbtop, out, f"{out}_FB"); R(fbbot, f"{out}_FB", "GND")
         decouple(out, "47u", "47u", "22u", "100n")
         decouple("12V_MAIN", "10u", "100n")

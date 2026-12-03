@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "filename": "ipc-7.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "c563e70a-4097-5d25-813e-0f46c62813d4",
+      "Root"
+    ]
+  ]
+}

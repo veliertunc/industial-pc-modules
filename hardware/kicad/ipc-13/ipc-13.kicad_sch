@@ -1,0 +1,466 @@
+(kicad_sch
+	(version 20250610)
+	(generator "ipc_kicad_export")
+	(generator_version "1.0")
+	(uuid "abe7117d-a1df-5847-9868-4c2f136ee787")
+	(paper "A3")
+	(title_block
+		(title "IPC-13 carrier - Overview")
+		(date "2026-12-03")
+		(rev "A")
+		(company "IPC Modules reference design")
+		(comment 1 "IPC-13: 13.3in 1920x1080 eDP, VIN 18-36 V")
+		(comment 2 "Generated from SKiDL by kicad_export.py - do not hand-edit")
+		(comment 3 "Logical pin numbers - capture with vendor symbols")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25.4 50.8)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64c65a32-0214-5b1f-825d-72c5133e607c")
+		(property "Sheetname" "power"
+			(at 25.4 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 81.8916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Power input, protection and rails\n90 parts"
+		(exclude_from_sim no)
+		(at 27.94 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07369bb7-9c74-502e-bca3-f12bbfd98c71")
+	)
+	(sheet
+		(at 121.92 50.8)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9763754f-330f-5e36-9f9a-9f2b7ca7d82b")
+		(property "Sheetname" "module"
+			(at 121.92 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "module.kicad_sch"
+			(at 121.92 81.8916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "COM-HPC Client module connector\n9 parts"
+		(exclude_from_sim no)
+		(at 124.46 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "571fc4e1-95bd-5e05-b9bd-515dca6a2b42")
+	)
+	(sheet
+		(at 218.44 50.8)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "820c69cd-37cc-5ca0-bcc2-15baec819784")
+		(property "Sheetname" "supervisor"
+			(at 218.44 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "supervisor.kicad_sch"
+			(at 218.44 81.8916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "STM32G474 supervisor MCU, sensors, fan\n33 parts"
+		(exclude_from_sim no)
+		(at 220.98 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bfdfd580-ab41-52e1-85dc-a9b61f0446da")
+	)
+	(sheet
+		(at 314.96 50.8)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "00c838eb-adc6-5696-b355-b1f40a2eb10d")
+		(property "Sheetname" "usb"
+			(at 314.96 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 314.96 81.8916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "4x USB 3.2 Type-A, hub, port power\n68 parts"
+		(exclude_from_sim no)
+		(at 317.5 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af502619-b44d-5be4-a058-709feb997f6b")
+	)
+	(sheet
+		(at 25.4 101.6)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9f204985-d41a-511e-80b3-cb0e850c2dff")
+		(property "Sheetname" "ethernet"
+			(at 25.4 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 25.4 132.6916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "2x 2.5GbE Intel i226-IT\n46 parts"
+		(exclude_from_sim no)
+		(at 27.94 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "986685d1-088d-51db-b630-e2eae954dcdc")
+	)
+	(sheet
+		(at 121.92 101.6)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "819a16d7-0cc8-5a58-83ab-12ac8787ab8a")
+		(property "Sheetname" "display"
+			(at 121.92 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 121.92 132.6916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "Panel, backlight, touch\n20 parts"
+		(exclude_from_sim no)
+		(at 124.46 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e8253b6-b7ec-5397-a40b-8d7f80fab7c1")
+	)
+	(sheet
+		(at 218.44 101.6)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "66641796-9c73-59ac-8d07-80fa29e8756d")
+		(property "Sheetname" "industrial_io"
+			(at 218.44 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "industrial_io.kicad_sch"
+			(at 218.44 132.6916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "8x isolated DI, 4x isolated DO\n57 parts"
+		(exclude_from_sim no)
+		(at 220.98 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad7099d5-60f2-5a81-9c40-35bfc7189143")
+	)
+	(sheet
+		(at 314.96 101.6)
+		(size 76.2 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c591c2e1-8e70-5957-8cd0-1b38e2e37c0c")
+		(property "Sheetname" "storage"
+			(at 314.96 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 314.96 132.6916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ipc-13"
+				(path "/abe7117d-a1df-5847-9868-4c2f136ee787"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text "M.2 NVMe, board-ID EEPROM\n10 parts"
+		(exclude_from_sim no)
+		(at 317.5 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "632b82d2-aea9-500c-a7b3-e0649fd24eac")
+	)
+	(text "IPC-13 AI 13.3in local-AI industrial PC\nDisplay: 13.3in 1920x1080 eDP   Module: COM-HPC Client, 128 GB unified-memory APU (55-120 W)   VIN: 18-36 V\nEvery variant: 4x USB 3.2 Type-A, 2x 2.5GbE (i226-IT), 8 DI / 4 DO isolated, STM32G474 supervisor.\nConnectivity uses global labels (net name = SKiDL net name). See hardware/README.md for the capture flow."
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a140aa7d-d3ab-5449-a905-8212874b2894")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

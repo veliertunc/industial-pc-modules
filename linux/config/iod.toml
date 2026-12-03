@@ -11,3 +11,11 @@ power_fail_grace_s = 5
 monitor_usb = true
 monitor_eth = true
 hotplug_poll_ms = 2000
+
+# MCU settings pushed after every connect (RAM only; use the "mcu_cfg" socket op with
+# "save":true for values that must hold before Linux boots, e.g. auto_on).
+# provision.sh fills this table from linux/setup/variants/<variant>.env.
+# [mcu_settings]
+# fan_present = 1
+# vin_low_mv = 8500
+# do_safe = 0

@@ -89,8 +89,11 @@ install -D -m 0644 "$LINUX_DIR/config/polkit/50-ipc-power.rules" /etc/polkit-1/r
 install -m 0644 "$LINUX_DIR/config/avahi/ipc-agent.service" /etc/avahi/services/
 udevadm control --reload && udevadm trigger --subsystem-match=tty || true
 
-# fan presence -> MCU config is pushed by ipc-iod; record for reference
+# Variant-specific supervisor settings: ipc-iod pushes [mcu_settings] after every MCU connect.
 echo "FAN_PRESENT=$FAN_PRESENT" > /etc/ipc/hardware.env
+if ! grep -q '^\[mcu_settings\]' /etc/ipc/iod.toml; then
+  printf '\n[mcu_settings]\nfan_present = %s\nvin_low_mv = %s\n' "$FAN_PRESENT" "${MCU_VIN_LOW_MV:-8500}" >> /etc/ipc/iod.toml
+fi
 
 # API token (only the hash is stored)
 if [[ ! -s /etc/ipc/tokens.sha256 ]]; then

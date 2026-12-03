@@ -43,7 +43,7 @@ def supervisor_block(v):
     C("100nF", "MCU_NRST"); R("10k", "MCU_BOOT0", "GND")
 
     # SWD (Tag-Connect TC2030-IDC-NL)
-    swd = ic("TC2030", ["VCC", "SWDIO", "NRST", "SWCLK", "GND", "SWO"], "Connector:Tag-Connect_TC2030-IDC-NL",
+    swd = ic("TC2030", ["VCC", "SWDIO", "NRST", "SWCLK", "GND", "SWO"], "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical",
              mpn="TC2030-IDC-NL", prefix="J")
     connect(swd, {"VCC": "3V3_SBY", "SWDIO": "SWDIO", "NRST": "MCU_NRST", "SWCLK": "SWCLK", "GND": "GND",
                   "SWO": "SWO"})

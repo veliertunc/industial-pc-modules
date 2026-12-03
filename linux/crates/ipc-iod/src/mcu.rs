@@ -177,6 +177,12 @@ async fn after_connect(mcu: Arc<Mcu>) {
     if let Err(e) = mcu.request(json!({ "cmd": "cfg_set", "key": "wdt_s", "val": wdt })).await {
         warn!("setting MCU watchdog timeout: {e:#}");
     }
+    for (key, val) in &mcu.cfg.mcu_settings {
+        match mcu.request(json!({ "cmd": "cfg_set", "key": key, "val": val })).await {
+            Ok(_) => info!(%key, val, "MCU setting applied"),
+            Err(e) => warn!(%key, "setting MCU {key}: {e:#}"),
+        }
+    }
 }
 
 /// Connection supervisor: open the port, pump lines both ways, reconnect on failure.

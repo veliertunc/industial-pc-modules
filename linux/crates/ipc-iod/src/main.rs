@@ -44,6 +44,9 @@ pub struct Config {
     pub monitor_usb: bool,
     pub monitor_eth: bool,
     pub hotplug_poll_ms: u64,
+    /// Extra MCU settings pushed (RAM only, not saved to NVS) after every connect,
+    /// e.g. `fan_present = 0`, `vin_low_mv = 17000`, `do_safe = 0`. See docs/protocol.md.
+    pub mcu_settings: std::collections::BTreeMap<String, i64>,
 }
 
 impl Default for Config {
@@ -61,6 +64,7 @@ impl Default for Config {
             monitor_usb: true,
             monitor_eth: true,
             hotplug_poll_ms: 2000,
+            mcu_settings: Default::default(),
         }
     }
 }

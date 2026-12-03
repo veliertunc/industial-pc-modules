@@ -58,7 +58,7 @@ def usb_block(v):
     decouple("3V3_MAIN", "4.7u", "100n", "100n", "100n")
 
     # Hub port 1 -> touch connector, port 4 -> service header (port 2: MCU, port 3: M.2 E-key BT)
-    t = ic("TOUCH_6P", ["5V", "DM", "DP", "GND", "RST#", "SHIELD"], "Connector_FFC-FPC:Hirose_FH12-6S-0.5SH_1x06",
+    t = ic("TOUCH_6P", ["5V", "DM", "DP", "GND", "RST#", "SHIELD"], "Connector_FFC-FPC:Hirose_FH12-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal",
            mpn="FH12-6S-0.5SH", prefix="J", desc="PCAP touch (USB HID)")
     connect(t, {"5V": "5V_MAIN", "DM": "HUB_DN1_N", "DP": "HUB_DN1_P", "GND": "GND", "RST#": "PG_5V_MAIN",
                 "SHIELD": "CHASSIS"})

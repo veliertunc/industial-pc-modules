@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ipc")(type "KiCad")(uri "${KIPRJMOD}/ipc_ipc-7.kicad_sym")(options "")(descr "Generated IPC carrier symbols"))
+)
