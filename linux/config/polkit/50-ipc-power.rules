@@ -1,0 +1,11 @@
+// Allow the unprivileged ipc-iod daemon (user "ipc") to power off / reboot the system,
+// e.g. on a front-button press or an input power failure reported by the supervisor MCU.
+polkit.addRule(function (action, subject) {
+    if (subject.user == "ipc" &&
+        (action.id == "org.freedesktop.login1.power-off" ||
+         action.id == "org.freedesktop.login1.power-off-multiple-sessions" ||
+         action.id == "org.freedesktop.login1.reboot" ||
+         action.id == "org.freedesktop.login1.reboot-multiple-sessions")) {
+        return polkit.Result.YES;
+    }
+});

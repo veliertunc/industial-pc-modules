@@ -1,0 +1,27 @@
+[Unit]
+Description=IPC IO daemon (supervisor MCU bridge, host watchdog, USB/Ethernet events)
+After=local-fs.target systemd-udevd.service
+Wants=systemd-udevd.service
+
+[Service]
+Type=notify
+User=ipc
+Group=ipc
+SupplementaryGroups=dialout
+ExecStart=/usr/bin/ipc-iod --config /etc/ipc/iod.toml
+Restart=always
+RestartSec=2
+WatchdogSec=60
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+DeviceAllow=char-ttyACM rw
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+ReadWritePaths=/var/lib/ipc /run/ipc
+MemoryMax=128M
+
+[Install]
+WantedBy=multi-user.target

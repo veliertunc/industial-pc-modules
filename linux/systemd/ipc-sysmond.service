@@ -1,0 +1,28 @@
+[Unit]
+Description=IPC system monitor (metrics, alerts)
+After=local-fs.target
+Documentation=file:///usr/share/doc/ipc/architecture.md
+
+[Service]
+Type=notify
+User=ipc
+Group=ipc
+ExecStart=/usr/bin/ipc-sysmond --config /etc/ipc/sysmond.toml
+Restart=always
+RestartSec=3
+WatchdogSec=60
+Nice=5
+# hardening
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+ReadWritePaths=/var/lib/ipc /run/ipc
+MemoryMax=128M
+
+[Install]
+WantedBy=multi-user.target

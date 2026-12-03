@@ -1,0 +1,9 @@
+[Match]
+Name=mgmt0
+
+[Network]
+Address=@MGMT_ADDRESS@
+LinkLocalAddressing=ipv6
+MulticastDNS=no
+# Management network: no default route by default (set MGMT_GATEWAY to add one)
+@MGMT_GATEWAY_LINE@

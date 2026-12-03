@@ -1,0 +1,9 @@
+# Pin the i226 on module PCIe lane 0 (front port "MGMT") to the name mgmt0.
+# Find the path on a booted unit with:  udevadm info /sys/class/net/<if> | grep ID_PATH=
+# provision.sh rewrites Path= from MGMT_PCI_PATH if set.
+[Match]
+Path=pci-0000:01:00.0
+Driver=igc
+
+[Link]
+Name=mgmt0

@@ -1,0 +1,6 @@
+# Supervisor MCU: composite USB device with two CDC-ACM functions.
+#   interface 00 -> /dev/ipc-mcu      (JSON telemetry/command link, owned by ipc-iod)
+#   interface 02 -> /dev/ipc-mcu-smp  (SMP/mcumgr firmware update, used by ipc-agentd)
+# VID/PID 1209:5050 is a pid.codes test ID - replace with your own allocation.
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5050", ENV{ID_USB_INTERFACE_NUM}=="00", SYMLINK+="ipc-mcu", GROUP="ipc", MODE="0660", ENV{ID_MM_DEVICE_IGNORE}="1"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5050", ENV{ID_USB_INTERFACE_NUM}=="02", SYMLINK+="ipc-mcu-smp", GROUP="root", MODE="0600", ENV{ID_MM_DEVICE_IGNORE}="1"

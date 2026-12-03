@@ -1,0 +1,9 @@
+[Match]
+Name=plant0
+
+[Network]
+DHCP=yes
+LinkLocalAddressing=no
+
+[DHCPv4]
+RouteMetric=100

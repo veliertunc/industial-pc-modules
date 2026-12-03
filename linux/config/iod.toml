@@ -1,0 +1,13 @@
+# ipc-iod configuration
+serial_port = "/dev/ipc-mcu"
+db_path = "/var/lib/ipc/ipc.db"
+socket_path = "/run/ipc/iod.sock"
+kick_interval_s = 10
+mcu_wdt_timeout_s = 120        # MCU resets the module if not kicked for this long (0 = off)
+telemetry_store_s = 10
+on_button_short = "poweroff"   # "poweroff" | "ignore"
+shutdown_on_power_fail = true
+power_fail_grace_s = 5
+monitor_usb = true
+monitor_eth = true
+hotplug_poll_ms = 2000

@@ -1,0 +1,29 @@
+[Unit]
+Description=llama.cpp server (gpt-oss-120b, OpenAI-compatible API on 127.0.0.1:8080)
+After=network-online.target
+Wants=network-online.target
+# Ollama and llama-server should not both hold a 120B model in memory.
+Conflicts=ollama.service
+
+[Service]
+User=llm
+Group=llm
+SupplementaryGroups=video render
+EnvironmentFile=/etc/ipc/llama-server.env
+Environment=LD_LIBRARY_PATH=/opt/llama.cpp/bin
+ExecStart=/opt/llama.cpp/bin/llama-server \
+  --host 127.0.0.1 --port 8080 \
+  -hf ${LLAMA_HF_REPO} --alias ${LLAMA_ALIAS} \
+  --ctx-size ${LLAMA_CTX} --n-gpu-layers 999 --flash-attn on \
+  --jinja --threads-http 4 --parallel 1 --no-mmap
+TimeoutStartSec=infinity
+Restart=always
+RestartSec=10
+Nice=5
+OOMScoreAdjust=500
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/llama
+
+[Install]
+WantedBy=multi-user.target

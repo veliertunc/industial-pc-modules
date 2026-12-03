@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ipc-proto",
+    "crates/ipc-common",
+    "crates/ipc-sysmond",
+    "crates/ipc-iod",
+    "crates/ipc-agentd",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.78"
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-journald = "0.3"
+rusqlite = { version = "0.31", features = ["bundled"] }
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+sd-notify = "0.4"
+ipc-proto = { path = "crates/ipc-proto" }
+ipc-common = { path = "crates/ipc-common" }
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 4

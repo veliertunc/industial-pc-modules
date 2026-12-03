@@ -1,0 +1,30 @@
+[package]
+name = "ipc-iod"
+description = "IPC IO daemon: supervisor-MCU bridge, host watchdog, USB/Ethernet event logging"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+clap.workspace = true
+rusqlite.workspace = true
+ipc-proto.workspace = true
+ipc-common.workspace = true
+tokio-serial = "5.4"
+
+[package.metadata.deb]
+maintainer = "IPC Modules"
+depends = "$auto, policykit-1 | polkitd"
+assets = [
+    ["target/release/ipc-iod", "usr/bin/", "755"],
+    ["../../systemd/ipc-iod.service", "lib/systemd/system/", "644"],
+    ["../../config/iod.toml", "etc/ipc/", "644"],
+    ["../../udev/99-ipc-supervisor.rules", "lib/udev/rules.d/", "644"],
+    ["../../config/polkit/50-ipc-power.rules", "usr/share/polkit-1/rules.d/", "644"],
+]
+conf-files = ["/etc/ipc/iod.toml"]

@@ -1,0 +1,12 @@
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<!-- Advertises the management agent so the host app can discover devices on mgmt0. -->
+<service-group>
+  <name replace-wildcards="yes">IPC %h</name>
+  <service>
+    <type>_ipc-agent._tcp</type>
+    <port>8443</port>
+    <txt-record>api=/api/v1</txt-record>
+    <txt-record>tls=1</txt-record>
+  </service>
+</service-group>

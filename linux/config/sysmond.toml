@@ -1,0 +1,11 @@
+# ipc-sysmond configuration
+interval_s = 5
+db_path = "/var/lib/ipc/ipc.db"
+metrics_json = "/run/ipc/metrics.json"
+metrics_retention_h = 72
+events_retention_d = 30
+cpu_temp_warn_c = 90.0
+cpu_temp_crit_c = 100.0
+mem_warn_pct = 92.0
+disk_warn_pct = 90.0
+alert_repeat_s = 900

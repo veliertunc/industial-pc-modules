@@ -1,0 +1,22 @@
+[Unit]
+Description=IPC management agent (HTTPS API for the host app)
+After=network-online.target ipc-iod.service ipc-sysmond.service
+Wants=network-online.target
+
+[Service]
+Type=notify
+# Runs as root: needs systemctl, apt/dpkg and reboot. The attack surface is limited to an
+# authenticated TLS API with an allow-list of services and signed update bundles.
+ExecStart=/usr/bin/ipc-agentd --config /etc/ipc/agentd.toml
+Restart=always
+RestartSec=3
+WatchdogSec=60
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target

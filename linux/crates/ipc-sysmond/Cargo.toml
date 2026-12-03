@@ -1,0 +1,26 @@
+[package]
+name = "ipc-sysmond"
+description = "IPC system monitor daemon: CPU/memory/temperature/disk/network/GPU metrics and alerts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+clap.workspace = true
+libc.workspace = true
+rusqlite.workspace = true
+ipc-proto.workspace = true
+ipc-common.workspace = true
+
+[package.metadata.deb]
+maintainer = "IPC Modules"
+assets = [
+    ["target/release/ipc-sysmond", "usr/bin/", "755"],
+    ["../../systemd/ipc-sysmond.service", "lib/systemd/system/", "644"],
+    ["../../config/sysmond.toml", "etc/ipc/", "644"],
+]
+conf-files = ["/etc/ipc/sysmond.toml"]

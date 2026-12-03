@@ -1,0 +1,7 @@
+# i226 on module PCIe lane 1 (front port "PLANT") -> plant0
+[Match]
+Path=pci-0000:02:00.0
+Driver=igc
+
+[Link]
+Name=plant0

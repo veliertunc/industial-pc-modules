@@ -1,0 +1,43 @@
+# ipc-agentd configuration
+listen = "0.0.0.0:8443"          # nftables restricts 8443 to the mgmt0 interface
+tls = true
+tls_cert = "/etc/ipc/tls/agent.crt"
+tls_key = "/etc/ipc/tls/agent.key"
+token_hashes_file = "/etc/ipc/tokens.sha256"
+device_file = "/etc/ipc/device.toml"
+db_path = "/var/lib/ipc/ipc.db"
+iod_socket = "/run/ipc/iod.sock"
+metrics_json = "/run/ipc/metrics.json"
+upload_dir = "/var/lib/ipc/uploads"
+max_upload_mb = 4096
+update_pubkey = "/etc/ipc/update-ed25519.pub"
+installed_file = "/var/lib/ipc/installed.json"
+managed_services = [
+  "ipc-sysmond.service",
+  "ipc-iod.service",
+  "ipc-agentd.service",
+  "ollama.service",
+  "llama-server.service",
+  "ipc-kiosk.service",
+  "ssh.service",
+  "chrony.service",
+]
+
+[firmware]
+tool = "mcumgr"
+conn_args = ["--conntype", "serial", "--connstring", "dev=/dev/ipc-mcu-smp,baud=115200,mtu=512"]
+reboot_wait_s = 60
+
+[llm]
+ollama_url = "http://127.0.0.1:11434"
+
+[[llm.backends]]
+name = "ollama"
+kind = "ollama"
+base_url = "http://127.0.0.1:11434/v1"
+
+# Enabled by linux/llm/install-llamacpp.sh (gpt-oss-120b GGUF on llama.cpp)
+[[llm.backends]]
+name = "llamacpp"
+kind = "llamacpp"
+base_url = "http://127.0.0.1:8080/v1"
