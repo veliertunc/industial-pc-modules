@@ -1,0 +1,688 @@
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap_external>:940=>D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: Missing tag on DCIN_3P instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag nYCKC49x70 generated for DCIN_3P.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag O8lxaHJG7j generated for D.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag FsE7kBwLGo generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag sBSXYQJGXf generated for R.
+WARNING: Missing tag on LM74700 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag qq8qy6ppIi generated for LM74700.
+WARNING: Missing tag on NFET_RP instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 1mWpUKfsVy generated for NFET_RP.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag mYMQsptmrD generated for C.
+WARNING: Missing tag on TPS26630 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag l7fcMJ3_Ab generated for TPS26630.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 3DxPR2sjS1 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ePZwQAZj5h generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag vcqeml2Rwo generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag V5p4ggvoiP generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag gd4HgOMToT generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag TrEJehZekj generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Aro8EQEqg8 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag V1NtUvPPku generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 8BqTWmSfkW generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 8sZLS8TjgQ generated for R.
+WARNING: Missing tag on INA238 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag DhG0RVpztm generated for INA238.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag fzTrm6tHTA generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag M82Njf_etT generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag LtAOc7i5vA generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wWyRj_pM7n generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag TuPLblcfD_ generated for C.
+WARNING: Missing tag on LMR36006 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 7q3DlIDYv4 generated for LMR36006.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag UBwc6byB88 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag HKUE4r0lwT generated for C.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag YHULDtDvtw generated for L.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 8ihmmrd0Wi generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _BzyDxeDZ6 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag keEcJgfUzV generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag KX0nIYMXXA generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag nIJb2U5xX3 generated for C.
+WARNING: Missing tag on LMR36015 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag jik9gRl9va generated for LMR36015.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag lNP8A345ae generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag heHVxnpi2i generated for C.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6mgfCXUkSa generated for L.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag zLy2002FyE generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wPrNUn9Psx generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _4kB4PaJYx generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag sCGLs1Pt4F generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 4HVzxnd4nT generated for C.
+WARNING: Missing tag on LM5177 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 2BPtUYa3XW generated for LM5177.
+WARNING: Missing tag on Q_BB1 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag zZ_4WXuxA0 generated for Q_BB1.
+WARNING: Missing tag on Q_BB2 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag LOjpLCUFNb generated for Q_BB2.
+WARNING: Missing tag on Q_BB3 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 0K610gkbpO generated for Q_BB3.
+WARNING: Missing tag on Q_BB4 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag rutALu2nsp generated for Q_BB4.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag yo6AOiNuzu generated for L.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag kx7M6BPK7M generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag yrDJA82d7d generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag dWNMVUQelW generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag tZpw8M6hC7 generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wQYRbgqD6r generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Eo73Avfu0r generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag HWlAbXdz9d generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Z6VBrFw11h generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Xfxwpkv0uY generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag SSLxW3XUIz generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag l547LX7Spx generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 2FM54ZKSis generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _8kti1Y2V5 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag xYMxJUDDjD generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 2nL3Tq5e0o generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag prDgfB1wRR generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag aqnwWM9B1p generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ana46Wtg7f generated for C.
+WARNING: Missing tag on TPS56637 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 1BtfKzW_nd generated for TPS56637.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag MRmFzPjHdV generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7FlUJ1WY3C generated for C.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5VI2VCAvDf generated for L.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 16D2PPUMjt generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag TQe9SQfDSr generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 65yfb4U0Oy generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag vR4svHeRpd generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 71CGPzYulx generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag PJTSUz8NDa generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag kAiBHvtF2X generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ONmdW18Y4V generated for C.
+WARNING: Missing tag on TPS56637 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag jBSnEubp7B generated for TPS56637.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag KVKIl_NXmZ generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag lLGon3wNH9 generated for C.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag dWyvBDU0rq generated for L.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag nKfWLvbMIN generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag zv5NzTV0M8 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag YKVUnUkk5T generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag PcrePPZtAB generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WgPiPXnlHF generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag mbpb799Bz5 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Wazdl90AoJ generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag r7o4dloZZg generated for C.
+WARNING: Missing tag on COMHPC_CLIENT instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag JRfkhtsdH_ generated for COMHPC_CLIENT.
+WARNING: Missing tag on BAT_CR2032 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag jLyUkUt0c3 generated for BAT_CR2032.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag c9I8DFgrxm generated for D.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 3QutAXLBXO generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag MKP2rlIbik generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 1kK2C4q4Qs generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag RSnhBy4zdM generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag yyeXZtEyTS generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 0cqFGJ4e9k generated for R.
+WARNING: Missing tag on STM32G474RET6 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag zY4bcDs8_a generated for STM32G474RET6.
+WARNING: Missing tag on FB instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag oEHIpeZUY2 generated for FB.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ZmlMrpsuFE generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag rzHmPRpd4E generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7zSHbg889G generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag OX7OF2v76p generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag RTzxQDCQNA generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag sijITTo6m9 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6tZBFVjoRl generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5UiKVNx28P generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag w0HlsjuUKP generated for R.
+WARNING: Missing tag on TC2030 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag Jp6sUTDELJ generated for TC2030.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5QnRCzO5rB generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ox5bxCTyiU generated for R.
+WARNING: Missing tag on SW_PUSH_IP67 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag VDnH7zjSJW generated for SW_PUSH_IP67.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6OZXBUkeLR generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 4vm_h6iFUt generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag lAVCxTw4Ee generated for R.
+WARNING: Missing tag on FAN_4P instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag MEqfOGAFjA generated for FAN_4P.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag n_5FNmI0k2 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wHVP0MZF2w generated for R.
+WARNING: Missing tag on AT24C02 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag iw0Ax2Oru_ generated for AT24C02.
+WARNING: Missing tag on TMP1075 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag boWIHs1v_J generated for TMP1075.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Ms9q0Th_KN generated for C.
+WARNING: Missing tag on TMP1075 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 6Ct0C4ND6N generated for TMP1075.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag LU0P5CGRKB generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag NIga2PGv8W generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag KcomL6OAqw generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag qPRguA_vOJ generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag JBw4huZVnl generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag cg5fVOVO6q generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag lTailCvrw2 generated for R.
+WARNING: Missing tag on TPS2553 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag Z9h6H7pl9a generated for TPS2553.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag y3PhofLqpG generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Y0KSzhQzbP generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _BOimI0qcS generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag mszqomhyMS generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag gYOzR9rR_e generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag YjOSjU9nZV generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wpiVCc6yoc generated for C.
+WARNING: Missing tag on USB3_A instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag NGKPdfT1KL generated for USB3_A.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 4zQKUr1Siq generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7BuA0oOMWg generated for C.
+WARNING: Missing tag on TPD4EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag QKKTAbnAdB generated for TPD4EUSB30.
+WARNING: Missing tag on TPD2EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 8hCT1L7iRA generated for TPD2EUSB30.
+WARNING: Missing tag on TPS2553 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 47_fUg2TH1 generated for TPS2553.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag mViBohh0qz generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 2ChUUedoqU generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag OTTa7ZKoTG generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag iDia7PR4Qw generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag bMZiYbj2vd generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 1KsjWJ56u3 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag GVbnea6kXx generated for C.
+WARNING: Missing tag on USB3_A instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag qimSYB8jEJ generated for USB3_A.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag rpuKDxR7kS generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag NiwO3w1Kqf generated for C.
+WARNING: Missing tag on TPD4EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag A9fyJWTpDG generated for TPD4EUSB30.
+WARNING: Missing tag on TPD2EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag XcV3i1EiT_ generated for TPD2EUSB30.
+WARNING: Missing tag on TPS2553 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag pWp1C7oVs1 generated for TPS2553.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag td0GsJzASs generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6rIq6RL7Dk generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag PThlJzqnZQ generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag qVzHWYx1X1 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag I_AJsYniWm generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag LYhXU6OtFy generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag n1axpETTHj generated for C.
+WARNING: Missing tag on USB3_A instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 6BclR5gUsd generated for USB3_A.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag HPX_thMa5T generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag wpth8Zen26 generated for C.
+WARNING: Missing tag on TPD4EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag sRZAtXyof3 generated for TPD4EUSB30.
+WARNING: Missing tag on TPD2EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag laliHByqvQ generated for TPD2EUSB30.
+WARNING: Missing tag on TPS2553 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag ACXmIR8YRY generated for TPS2553.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag unkaVfOjjW generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6Cw2wW9Def generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag hRHK7RViRg generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag inzgC91PIM generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Slj_PodhdB generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WqDdV3ZMBA generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag jsZ3kPgpfw generated for C.
+WARNING: Missing tag on USB3_A instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag dZLGFACwIK generated for USB3_A.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag QDgGIcRrn5 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag AoUmAApT8U generated for C.
+WARNING: Missing tag on TPD4EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 8P2dZw5gtw generated for TPD4EUSB30.
+WARNING: Missing tag on TPD2EUSB30 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag zEVsOF9Tjw generated for TPD2EUSB30.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag LdvWXf1Bv5 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag jV102oXbXZ generated for R.
+WARNING: Missing tag on USB2514B instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag b0j95ROAOm generated for USB2514B.
+WARNING: Missing tag on XTAL_24M instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 5CsvUbq6_x generated for XTAL_24M.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag w6C_Ldp0_f generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7F0lEJjK6r generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 4MSZaEWXw0 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag rf2AhhuY13 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag yJlbBUfi5q generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag XNhwm5MoX5 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ycwB3rVwUO generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 0tWWiZFTj6 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag W_92Zv9tbn generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag vVTFxZ524Z generated for C.
+WARNING: Missing tag on TOUCH_6P instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 7FvR1xitCA generated for TOUCH_6P.
+WARNING: Missing tag on SVC_USB_4P instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 4bXUaKUcjq generated for SVC_USB_4P.
+WARNING: Missing tag on I226-IT instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag SyHcL6QBM8 generated for I226-IT.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 0bX6BmLvxB generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag KaKRzbmpdO generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag KsLIOvGfEb generated for R.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag b6MZSdPhWv generated for L.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag GnOb8OLJTa generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag qAcsTSmEAi generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag VmLiDfwYvI generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag cQ2Davqut7 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WwdQ4Aardl generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag HqMDYpnrxz generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag pWDVh1ydcQ generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ZeyAc7UXPf generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag kfRNnk9teS generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag BF4vc5Qw10 generated for R.
+WARNING: Missing tag on XTAL_25M instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 9XYlB5LAkA generated for XTAL_25M.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag jZMwj4iszC generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Oa5wod1641 generated for C.
+WARNING: Missing tag on W25Q16JV instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag SwZUScGgwh generated for W25Q16JV.
+WARNING: Missing tag on TVS_MDI_4L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag J6mxSsPVnw generated for TVS_MDI_4L.
+WARNING: Missing tag on RJ45_MAGJACK_2G5 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag zdbtEBaMEm generated for RJ45_MAGJACK_2G5.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WKMAjDeqK5 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5PDIcfYEbW generated for R.
+WARNING: Missing tag on I226-IT instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag L9JIOI3L6P generated for I226-IT.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag FSDeC5IBxl generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag OdQGba_v6_ generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 4OlDkBooSP generated for R.
+WARNING: Missing tag on L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag QPckLBaPzt generated for L.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag YxlNOhpNfU generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ELWy0jW6u7 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 9Flg3I56hI generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag C36zsx2k6G generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag g0zaZevJiM generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag FRb1GIoXDg generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 3Mc5Rx8fTq generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 9w3oHGJywy generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Ge8ENThfBJ generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag BZdPivkXkD generated for R.
+WARNING: Missing tag on XTAL_25M instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag yq7hXH9jzI generated for XTAL_25M.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag A9aFv1q5yu generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5O9UlaWnD6 generated for C.
+WARNING: Missing tag on W25Q16JV instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag Lbfo0yai9y generated for W25Q16JV.
+WARNING: Missing tag on TVS_MDI_4L instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 4Zv2ba13w3 generated for TVS_MDI_4L.
+WARNING: Missing tag on RJ45_MAGJACK_2G5 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag CYK529lsH5 generated for RJ45_MAGJACK_2G5.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag p64FtC1y5b generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ujL6lAx0Br generated for R.
+WARNING: Missing tag on TPS22918 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag NA6zyaABIz generated for TPS22918.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag b9P6QEAc_4 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 6B77E8jtG7 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag yExO4hdNLb generated for C.
+WARNING: Missing tag on TPS22810 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag B6Wi96FYl7 generated for TPS22810.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Yxfan2WC3w generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag l9rquT4AVC generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _2hvLYI1xv generated for C.
+WARNING: Missing tag on 74LVC1G08 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag RHKBqltObx generated for 74LVC1G08.
+WARNING: Missing tag on 74LVC1G157 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 0eMtbs_RGl generated for 74LVC1G157.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7qnFT7645G generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag dNkGDylPp4 generated for R.
+WARNING: Missing tag on PTN3460 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 1Rsv7lAhtr generated for PTN3460.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag JyfIsErk0y generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 9QYOy6jx3g generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag EYVtZo_wVV generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag O0hpvSkkR7 generated for C.
+WARNING: Missing tag on TLV75518 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 6U8A41ExMz generated for TLV75518.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 288vIOghuO generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag igQC2GXmKB generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Gu9ErkHtzi generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag TcNthxQAxa generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag MWRxYIruw8 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag r2T7wEC1cS generated for C.
+WARNING: Missing tag on LVDS_20P instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 0kfznMZSIi generated for LVDS_20P.
+WARNING: Missing tag on TB_10P_DI instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 7hGi3iI3Oa generated for TB_10P_DI.
+WARNING: Missing tag on TB_10P_DO instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag THTqh2IeWF generated for TB_10P_DO.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 0ZGSlxUUtf generated for D.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag GuLq5vzDD6 generated for D.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag NTZP1t9ViF generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 29gI5ADBPX generated for C.
+WARNING: Missing tag on ISO1212 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag ZdnZMs1dH6 generated for ISO1212.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Q7X_FQf3Ib generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WenDW5KcSa generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 2ERLvVJdbu generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag XH9_FMFUdh generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag FkSrF_iGt3 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 3OitESGWQa generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag jDQ0B8UjIM generated for C.
+WARNING: Missing tag on ISO1212 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag xRHq_ZygtW generated for ISO1212.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag dPdYkBPT10 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag QGw4HNbK_c generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag VeFSiZCwfF generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag Ko5TDCPm9b generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag iOH5Wa8xsE generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 5KeLpjQAt0 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag PSnlIus0i4 generated for C.
+WARNING: Missing tag on ISO1212 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 2fU6c6NAzz generated for ISO1212.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag VP9itCaqWc generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag u6TUwRHlOb generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag COcXbcIUV1 generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag T8uGEwz19L generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag AXQLB2GCIs generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag _HZrse4l35 generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag T7qE6fsMuO generated for C.
+WARNING: Missing tag on ISO1212 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag r96XgzrAM5 generated for ISO1212.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag kfrrTsrRsm generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag LEptvT8ynE generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 7gZaZe8OL3 generated for C.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag McRJNFMedE generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 3DPCGbV2lw generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ts6vWeX1nb generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag RIA4uBnJNT generated for C.
+WARNING: Missing tag on ISO7740 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag Qvu7bESNxX generated for ISO7740.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ru8waUglYn generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 405z5TIV8x generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag gTuzOblBEb generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag u0Y8WUAUAk generated for R.
+WARNING: Missing tag on TPS7A2533 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag CGVKLUZWQB generated for TPS7A2533.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag QqzFQRaJ1H generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag NBnpeegNcO generated for C.
+WARNING: Missing tag on TPS4H160 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag YTr1C2spQA generated for TPS4H160.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag WYIDR5qJcw generated for D.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag ZtXHLIrl75 generated for D.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 47l_yZX0Zz generated for D.
+WARNING: Missing tag on D instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag i1P5TObYXo generated for D.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag q_kb9qr9X1 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag mljKlsKdO0 generated for R.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag NUC1XDZjRA generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag lucIREnlvO generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag w8ixTaf5uv generated for C.
+WARNING: Missing tag on ISO7710 instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag 3EIjO3dRZ0 generated for ISO7710.
+WARNING: Missing tag on M2_M_KEY instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag q3AR1d3fef generated for M2_M_KEY.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag oDQFXlaP5t generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag XPmbGUIHid generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag uuFa7RxglW generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag XA6Tw_mGXW generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag DE97tyMjuG generated for C.
+WARNING: Missing tag on M2_E_KEY instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:20.
+WARNING: Random tag i85ieVJYu6 generated for M2_E_KEY.
+WARNING: Missing tag on R instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag AYNqAccxB6 generated for R.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag 9TBNQIiVtw generated for C.
+WARNING: Missing tag on C instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\blocks\parts.py:41.
+WARNING: Random tag zD29OdyA_L generated for C.
+WARNING: Missing tag on  instantiated at D:\Workspace\Projects\industial-pc-modules\hardware\schematics\<frozen importlib._bootstrap>:241.
+INFO: 679 warnings found while generating netlist.
+INFO: 0 errors found while generating netlist.
+
